@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "Calculator":{
+            "command": "C:\\Users\\Sameer\\Desktop\\MCPServer2\\venv\\Scripts\\python.exe",
+            "args": [
+                "Scenario2/fastmcp_calculator.py"
+            ],
+            "env": {}
+        }
+    }
+}
